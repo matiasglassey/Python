@@ -14,7 +14,8 @@ repas_total = float(input())
 
 # Calculs
 
-budget_total = prix_billet * nb_trajets + repas_total
+prix_trajets = prix_billet * nb_trajets
+budget_total = prix_trajets + repas_total
 moyenne_prix_trajet = prix_billet / nb_trajets
 type_budget_total = prix_billet + repas_total
 
